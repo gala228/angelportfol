@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <link rel="stylesheet" type="text/css" href="css/style.css"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Polina Antipina</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background-image: url('Foto/hhh.jpg'); 
+            background-size: cover; 
+            background-position: center; 
+            background-repeat: no-repeat;
+            font-size: 18px; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh; 
+        }
+        #wrapper {
+            text-align: left;
+            padding: 40px;
+            border-radius: 20px;
+            background-color: rgba(255, 255, 255, 0.95);
+            box-shadow: 0px 0px 20px rgba(0,0,0,0.3);
+            max-width: 900px;
+            margin: 0 auto;
+            width: 100%;
+        }
+        img {
+            transition: transform 0.3s;
+        }
+        
+        nav {
+            margin-top: 30px; 
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .nav-btn {
+            margin-bottom: 0;
+            text-decoration: none;
+            color: #333;
+            font-size: 18px; 
+            padding: 14px 30px;
+            border-radius: 10px; 
+            background-color: rgba(255, 255, 255, 0.9); 
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            width: 80%;
+            max-width: 300px;
+            text-align: center;
+            font-weight: 600;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        
+        .nav-btn:hover {
+            background-color: rgba(0, 123, 255, 0.9);
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+            border-color: rgba(0, 123, 255, 0.5);
+        }
+        
+        .nav-btn i {
+            font-size: 16px;
+        }
+        
+        h2 {
+            color: #333;
+            font-size: 32px; 
+            margin-bottom: 15px;
+            font-weight: 700;
+            text-align: center;
+        }
+        
+        h3 {
+            font-size: 24px;
+            color: #2c3e50;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            border-left: 4px solid #3498db;
+            padding-left: 15px;
+        }
+        
+        .background-image {
+            position: absolute; 
+            top: 0; 
+            left: 0; 
+            width: 100%; 
+            height: 50%; 
+            object-fit: cover; 
+            opacity: 0.5; 
+            z-index: -1; 
+        }  
+        
+        .photo {
+            width: 300px; 
+            height: 300px; 
+            border-radius: 50%; 
+            object-fit: cover; 
+            margin: 20px auto; 
+            display: block; 
+            border: 5px solid rgba(255, 255, 255, 0.8);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+        
+        .bio {
+            background-color: rgba(52, 152, 219, 0.1);
+            padding: 20px;
+            border-radius: 15px;
+            margin: 25px 0;
+            line-height: 1.6;
+        }
+        
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 20px 0;
+        }
+        
+        .skill-tag {
+            background-color: #3498db;
+            color: white;
+            padding: 8px 18px;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        
+        .contacts-section {
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 2px solid rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        
+        .contacts-title {
+            font-size: 28px;
+            color: #333;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        
+        .contacts-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .contact-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            text-decoration: none;
+            color: #333;
+            font-size: 18px;
+            padding: 14px 25px;
+            border-radius: 10px;
+            background-color: rgba(255, 255, 255, 0.9);
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            font-weight: 600;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            min-width: 200px;
+        }
+        
+        .contact-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+        
+        .telegram-btn {
+            background-color: rgba(0, 136, 204, 0.9);
+            color: white;
+        }
+        
+        .telegram-btn:hover {
+            background-color: rgba(0, 119, 181, 0.9);
+        }
+        
+        @media (max-width: 768px) {
+            #wrapper {
+                padding: 25px;
+                margin: 20px;
+            }
+            h2 {
+                font-size: 26px;
+            }
+            .photo {
+                width: 200px;
+                height: 200px;
+            }
+            .nav-btn, .contact-btn {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <img src="img/загрузка.jpeg" class="background-image" alt="Background" /> 
+    <div id="wrapper">
+        <img src="img/photo_5323410899249262067_y.jpg" alt="Polina Antipina" class="photo">
+        <h2>Polina Antipina</h2>
+        <p style="text-align: center; font-size: 18px; color: #555;">IT student | Database enthusiast | Future developer</p>
+        
+        <div class="bio">
+            <p>Hi! I'm Polina, a 4th-year student at <strong>Amur Pedagogical College</strong>. I'm passionate about databases, backend development, and creating efficient digital solutions. Currently, I'm deepening my knowledge in SQL, PostgreSQL, Python, and database design using CASE tools.</p>
+            <p>Throughout my studies, I've worked on numerous projects — from small scripts to full database architectures. I enjoy turning complex problems into simple, elegant structures. This portfolio showcases my academic achievements, practical works, and personal projects.</p>
+        </div>
+        
+        <h3>Key skills</h3>
+        <div class="skills">
+            <span class="skill-tag">SQL / PostgreSQL</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Database modeling</span>
+            <span class="skill-tag">CASE tools (ERwin, Draw.io)</span>
+            <span class="skill-tag">Corel Draw</span>
+            <span class="skill-tag">HTML/CSS</span>
+        </div>
+        
+        <!-- Academic achievements section removed as requested -->
+        
+        <nav>
+            <a href="one.html" class="nav-btn"><i class="fas fa-graduation-cap"></i> 1st year</a>
+            <a href="ty.html" class="nav-btn"><i class="fas fa-book-open"></i> 2nd year</a>
+            <a href="three.html" class="nav-btn"><i class="fas fa-chart-line"></i> 3rd year</a>
+            <a href="he.html" class="nav-btn"><i class="fas fa-university"></i> 4th year</a>
+            <a href="proekt.html" class="nav-btn"><i class="fas fa-project-diagram"></i> Projects</a>
+        </nav>
+        
+        <section class="contacts-section">
+            <h3 class="contacts-title">Let's connect</h3>
+            <p style="margin-bottom: 15px;">Feel free to reach out for collaboration or just to say hi!</p>
+            <div class="contacts-container">
+                <a href="https://t.me/Polains" target="_blank" class="contact-btn telegram-btn">
+                    <i class="fab fa-telegram contact-icon"></i> Telegram
+                </a>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
